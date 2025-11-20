@@ -1,0 +1,7 @@
+echo "# Extin-o-marinha" >> README.md
+itinerário inicial
+git adicionar README.md
+git commit - m "primeiro commit"
+git branch -M principal
+git remote add origin https://github.com/brunovidalferreira20-spec/Extin-o--marinha.git
+git push - u origem main
